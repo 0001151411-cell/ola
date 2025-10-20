@@ -1,0 +1,23 @@
+header{
+font-size: 999px;
+font-family: 'Segoe UI', Tahoma,  Verdana, sans-serif;
+font-style: inherit;
+color:brown;
+text-align: center;
+display: flex;
+}
+h1{
+    font-size: 999px;
+    font-family: 'Segoe UI', Tahoma,  Verdana, sans-serif;
+font-style: inherit;
+color:brown;
+text-align: center;
+display: flex;
+}
+footer{
+    font-family: 'Segoe UI', Tahoma,  Verdana, sans-serif;
+font-style: inherit;
+color:brown;
+font-size: 999px;
+
+}
